@@ -1,5 +1,6 @@
 import pygame
 pygame.mixer.init()
+pygame.mixer.music.set_volume(1.0)
 
 playlist = [
     {"name": "ylia", "file": "your.mp3", "image": "piano.png"},
@@ -10,6 +11,12 @@ for i in range(len(playlist)):
     print(playlist[i]["name"])
 
 song = input("What song do you want to listen to? ")
+
+def pause():
+    pygame.mixer.music.pause()
+
+def unpause():
+    pygame.mixer.music.unpause()
 
 if song == "ylia":
     pygame.mixer.music.load("your.mp3")
