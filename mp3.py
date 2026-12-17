@@ -12,14 +12,12 @@ for i in range(len(playlist)):
 
 song = input("What song do you want to listen to? ")
 
-def pause():
-    pygame.mixer.music.pause()
+pygame.mixer.music.pause()
 
-def unpause():
-    pygame.mixer.music.unpause()
+pygame.mixer.music.unpause()
 
 if song == "ylia":
     pygame.mixer.music.load("your.mp3")
     pygame.mixer.music.play()
     while pygame.mixer.music.get_busy() == True:
-        continue
+        pygame.mixer.music.get_pos()
