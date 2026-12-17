@@ -16,9 +16,9 @@ pygame.mixer.music.pause()
 
 pygame.mixer.music.unpause()
 
-for track in playlist:
-    if song == track["name"]:
-        pygame.mixer.music.load(track["file"])
+for songs in playlist:
+    if song == songs["name"]:
+        pygame.mixer.music.load(songs["file"])
         pygame.mixer.music.play()
         while pygame.mixer.music.get_busy() == True:
             pygame.mixer.music.get_pos()
