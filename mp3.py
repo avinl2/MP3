@@ -18,3 +18,7 @@ for songs in playlist:
         pygame.mixer.music.play()
         while pygame.mixer.music.get_busy():
             continue
+
+pygame.mixer.music.pause()
+pygame.mixer.music.unpause()
+pygame.mixer.music.rewind()
